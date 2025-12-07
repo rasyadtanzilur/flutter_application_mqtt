@@ -1,0 +1,34 @@
+name: flutter_application_mqtt
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icon bawaan iOS
+  cupertino_icons: ^1.0.8
+
+  # --- LIBRARY IOT & GRAFIK ---
+  # Untuk komunikasi ke Broker
+  mqtt_client: ^10.2.0
+  
+  # Untuk mengolah data jika perlu
+  http: ^1.1.0
+  
+  # WAJIB ADA: Untuk membuat Grafik Keren di Menu History
+  fl_chart: ^0.68.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
